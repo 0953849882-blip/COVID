@@ -1,0 +1,79 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  /* Paleta celeste */
+  color-scheme: light;
+  color: #ffffff;
+  background-color: rgb(38, 95, 137);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Enlaces */
+a {
+  font-weight: 500;
+  color: #b9e6ff;
+  text-decoration: none;
+}
+a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+/* Body ocupa toda la pantalla */
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+/* Títulos */
+h1 {
+  font-size: 2.8em;
+  line-height: 1.2;
+  color: #e6f6ff;
+}
+
+h2, h3 {
+  color: #d2f0ff;
+}
+
+/* Botones */
+button {
+  border-radius: 8px;
+  border: 1px solid #9ddcff;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  cursor: pointer;
+  transition: background-color 0.25s, transform 0.2s;
+}
+
+button:hover {
+  background-color: rgba(255, 255, 255, 0.25);
+  transform: translateY(-2px);
+}
+
+button:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px #9ddcff;
+}
+
+/* Imágenes */
+img {
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+/* Secciones */
+section {
+  margin-bottom: 25px;
+}
